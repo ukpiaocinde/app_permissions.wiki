@@ -31,6 +31,7 @@ Our Privacy Policy may change occasionally. We will not reduce your rights under
 **About our permissions**
 
 Mp3 Music Player asks for permissions to read your PHONE STATE provide by the decice, If there coming phone calls in the process of playing music, we can pause playing music and answer the phone. Mp3 Music Player asks for permissions to used your RECORD_AUDIO so that we can support more devices to set the audio effects.
+
 **Contact Us**
 
 If you have any questions regarding privacy while using the Apps, please contact us via email at ukpiaocenter@gmail.com.
