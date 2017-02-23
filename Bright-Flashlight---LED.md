@@ -30,7 +30,7 @@ Our Privacy Policy may change occasionally. We will not reduce your rights under
 
 **About our permissions**
 
-Bright Flashlight + LED asks for permissions to use GET_ACCOUNTS and READ_CONTACTS feature provided by mobile device is used to allow Bright Flashlight to open the camera flash, and it is used for lighting.
+Bright Flashlight + LED asks for permissions to use CAMERA feature provided by mobile device is used to allow Bright Flashlight to open the camera flash, and it is used for lighting.
 
 **Contact Us**
 
